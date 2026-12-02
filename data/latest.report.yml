@@ -2,35 +2,35 @@ about:
   description: "Mirror of https://git.ffmpeg.org/ffmpeg.git"
   license: NOASSERTION
   homepage: https://ffmpeg.org/
-  head: 97f4ffe
+  head: b43823c
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T19:18:04Z
+  collectedAt: 2026-12-02T23:14:59Z
 timeline:
   created: 2011-04-14
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 68641
+  star: 68743
   watcher: 1571
-  fork: 14819
+  fork: 14837
   release: 0
-  contributor: 1656
+  contributor: 1657
   pullRequest: 0
   issue: 0
 language:
-  C: 72425835
+  C: 72508485
   Assembly: 6794505
-  Makefile: 1382062
+  Makefile: 1403635
   GLSL: 359421
   C++: 242305
   Cuda: 129506
   Objective-C: 118088
-  Shell: 79340
+  Shell: 80764
   Perl: 38255
   JavaScript: 34675
   Python: 11523
@@ -42,77 +42,77 @@ language:
   Roff: 1225
   Verilog: 638
   TypeScript: 160
-totalBytes: 81647667
+totalBytes: 81753314
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 642
+    commit: 712
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 1991
+    commit: 2061
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 2767
+    commit: 2841
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 4278
+    commit: 4352
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 7029
+    commit: 7103
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 11376
+    commit: 11418
 total:
   release: 0
   mergedPR: 0
   openPR: 0
   closedIssue: 0
   openIssue: 0
-  commit: 129422
+  commit: 129469
 ---
 path: /home/runner/.x-repo/github.com/FFmpeg/FFmpeg
-collectedAt: 2026-12-01T19:19:47Z
+collectedAt: 2026-12-02T23:18:07Z
 loc:
   C:
-    code: 1287174
-    comments: 133291
-    blanks: 201313
-    files: 3548
+    code: 1288606
+    comments: 133533
+    blanks: 201481
+    files: 3552
   CHeader:
-    code: 170330
-    comments: 74103
-    blanks: 23011
-    files: 1291
+    code: 170413
+    comments: 74192
+    blanks: 23036
+    files: 1292
   AssemblyGAS:
     code: 94188
     comments: 8709
@@ -124,14 +124,14 @@ loc:
     blanks: 7643
     files: 190
   Makefile:
-    code: 17748
-    comments: 1116
-    blanks: 4103
+    code: 17957
+    comments: 1151
+    blanks: 4142
     files: 191
   Sh:
-    code: 9554
-    comments: 702
-    blanks: 1100
+    code: 9579
+    comments: 704
+    blanks: 1101
     files: 27
   Glsl:
     code: 7365
@@ -229,10 +229,10 @@ loc:
     blanks: 635
     files: 23
 total:
-  code: 1670845
-  comments: 233289
-  blanks: 251659
-  files: 5650
+  code: 1672594
+  comments: 233657
+  blanks: 251892
+  files: 5655
 ---
 date: "2026-11-30"
 repo:
