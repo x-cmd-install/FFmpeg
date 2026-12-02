@@ -14,15 +14,15 @@ x install FFmpeg
 
 ## Code insight
 
-Total: **1,670,772** lines of code across **5460** files in the top 5 languages.
+Total: **1,672,521** lines of code across **5465** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,287,174 | 133,291 | 201,313 | 3548 |
-| CHeader | 170,330 | 74,103 | 23,011 | 1291 |
+| C | 1,288,606 | 133,533 | 201,481 | 3552 |
+| CHeader | 170,413 | 74,192 | 23,036 | 1292 |
 | AssemblyGAS | 94,188 | 8,709 | 9,759 | 240 |
 | Assembly | 70,419 | 8,232 | 7,643 | 190 |
-| Makefile | 17,748 | 1,116 | 4,103 | 191 |
+| Makefile | 17,957 | 1,151 | 4,142 | 191 |
 
 ## OpenSSF Scorecard
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 68,641 · **Forks**: 14,819 · **Open issues**: 0 · **Contributors**: 1,656
+- **Stars**: 68,743 · **Forks**: 14,837 · **Open issues**: 0 · **Contributors**: 1,657
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 129422
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 129469
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 642 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 1991 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 2767 |
-| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 4278 |
-| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 7029 |
-| last720d | 2024-12-11 | 0 | 0 | 0 | 0 | 0 | 11376 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 712 |
+| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 2061 |
+| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 0 | 2841 |
+| last180d | 2026-06-05 | 0 | 0 | 0 | 0 | 0 | 4352 |
+| 360d | 2025-12-07 | 0 | 0 | 0 | 0 | 0 | 7103 |
+| last720d | 2024-12-12 | 0 | 0 | 0 | 0 | 0 | 11418 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for FFmpeg lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:19:53Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:18:19Z._
