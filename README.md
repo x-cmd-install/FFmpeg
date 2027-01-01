@@ -14,15 +14,15 @@ x install FFmpeg
 
 ## Code insight
 
-Total: **1,703,625** lines of code across **5514** files in the top 5 languages.
+Total: **1,703,666** lines of code across **5514** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,312,052 | 136,324 | 204,346 | 3583 |
+| C | 1,312,080 | 136,329 | 204,348 | 3583 |
 | CHeader | 171,961 | 74,911 | 23,333 | 1303 |
 | AssemblyGAS | 94,008 | 8,718 | 9,764 | 240 |
 | Assembly | 71,484 | 8,481 | 7,721 | 191 |
-| Makefile | 22,719 | 2,014 | 5,261 | 197 |
+| Makefile | 22,732 | 2,020 | 5,263 | 197 |
 
 ## OpenSSF Scorecard
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 71,288 · **Forks**: 15,351 · **Open issues**: 0 · **Contributors**: 1,690
+- **Stars**: 71,404 · **Forks**: 15,377 · **Open issues**: 0 · **Contributors**: 1,691
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 131227
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 131241
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 1061 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 2535 |
-| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 4040 |
-| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 0 | 5715 |
-| 360d | 2026-01-05 | 0 | 0 | 0 | 0 | 0 | 8734 |
-| last720d | 2025-01-10 | 0 | 0 | 0 | 0 | 0 | 12953 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 1067 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 2541 |
+| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 4052 |
+| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 5727 |
+| 360d | 2026-01-06 | 0 | 0 | 0 | 0 | 0 | 8746 |
+| last720d | 2025-01-11 | 0 | 0 | 0 | 0 | 0 | 12959 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for FFmpeg lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:38:49Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:44:37Z._
